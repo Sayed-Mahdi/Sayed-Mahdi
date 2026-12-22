@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-### AI Systems Engineer & Machine Learning Researcher
+### AI Systems Engineer & Deep Learning Learning Researcher
 
 M.S. in Applied Data Science · Clarkson University
 
