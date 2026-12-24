@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 580px)" srcset="./assets/gpu-compact-animated.gif">
-    <source media="(min-width: 768px) and (max-width: 869px)" srcset="./assets/gpu-compact-animated.gif">
-    <img src="./assets/gpu-animated.gif" width="100%" alt="Sayed Mahdi — AI Systems Engineer | GPU Computing &amp; Deep Learning Research">
+    <source media="(max-width: 580px)" srcset="./assets/gpu-compact-animated.svg">
+    <source media="(min-width: 768px) and (max-width: 869px)" srcset="./assets/gpu-compact-animated.svg">
+    <img src="./assets/gpu-animated.svg" width="100%" alt="Sayed Mahdi — AI Systems Engineer | GPU Computing &amp; Deep Learning Research">
   </picture>
 </p>
 
